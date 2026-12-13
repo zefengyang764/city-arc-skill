@@ -1,0 +1,4 @@
+interface:
+  display_name: "City Arc Skill"
+  short_description: "把城市风物串成连续圆弧，制作分镜、旋转转场和横竖屏短片"
+  default_prompt: "用 $city-arc-skill 把这组城市素材做成圆弧连贯、向右旋转的抖音竖屏短片。"

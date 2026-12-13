@@ -1,0 +1,276 @@
+{
+  "aspect": "9:16",
+  "direction": "right",
+  "fps": 48,
+  "lead": 0.08333333333333333,
+  "audio": "",
+  "shots": [
+    {
+      "source": "plates/01.png",
+      "subject": "茶园",
+      "duration": 2,
+      "edge": null,
+      "turn": 0.64,
+      "travel": 0.469,
+      "glow": 0.76
+    },
+    {
+      "source": "plates/02.png",
+      "subject": "壶肩",
+      "duration": 1.25,
+      "edge": null,
+      "turn": 0.55,
+      "travel": 0.435,
+      "glow": 0.62
+    },
+    {
+      "source": "plates/03.png",
+      "subject": "工夫茶",
+      "duration": 1.75,
+      "edge": null,
+      "turn": 0.6,
+      "travel": 0.463,
+      "glow": 0.83
+    },
+    {
+      "source": "plates/04.png",
+      "subject": "杯沿",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.48,
+      "travel": 0.39,
+      "glow": 0.44
+    },
+    {
+      "source": "plates/05.png",
+      "subject": "瓷绘",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.45,
+      "travel": 0.41,
+      "glow": 0.76
+    },
+    {
+      "source": "plates/06.png",
+      "subject": "窑火",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.49,
+      "travel": 0.443,
+      "glow": 0.55
+    },
+    {
+      "source": "plates/07.png",
+      "subject": "剪纸",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.52,
+      "travel": 0.481,
+      "glow": 0.63
+    },
+    {
+      "source": "plates/08.png",
+      "subject": "标旗",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.51,
+      "travel": 0.444,
+      "glow": 0.64
+    },
+    {
+      "source": "plates/09.png",
+      "subject": "弦乐",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.54,
+      "travel": 0.468,
+      "glow": 0.98
+    },
+    {
+      "source": "plates/10.png",
+      "subject": "刺绣",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.46,
+      "travel": 0.41,
+      "glow": 0.6
+    },
+    {
+      "source": "plates/11.png",
+      "subject": "鼓面",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.54,
+      "travel": 0.45,
+      "glow": 0.77
+    },
+    {
+      "source": "plates/12.png",
+      "subject": "英歌舞",
+      "duration": 2,
+      "edge": null,
+      "turn": 0.54,
+      "travel": 0.472,
+      "glow": 0.68
+    },
+    {
+      "source": "plates/13.png",
+      "subject": "脸谱",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.43,
+      "travel": 0.419,
+      "glow": 0.59
+    },
+    {
+      "source": "plates/14.png",
+      "subject": "铜锣",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.59,
+      "travel": 0.49,
+      "glow": 0.95
+    },
+    {
+      "source": "plates/15.png",
+      "subject": "浪花",
+      "duration": 1.5,
+      "edge": null,
+      "turn": 0.56,
+      "travel": 0.446,
+      "glow": 0.5
+    },
+    {
+      "source": "plates/16.png",
+      "subject": "灯塔",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.6,
+      "travel": 0.478,
+      "glow": 0.63
+    },
+    {
+      "source": "plates/17.png",
+      "subject": "广济桥",
+      "duration": 1.5,
+      "edge": null,
+      "turn": 0.58,
+      "travel": 0.46,
+      "glow": 0.68
+    },
+    {
+      "source": "plates/18.png",
+      "subject": "金漆木雕",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.56,
+      "travel": 0.465,
+      "glow": 0.7
+    },
+    {
+      "source": "plates/19.png",
+      "subject": "骑楼",
+      "duration": 1.5,
+      "edge": null,
+      "turn": 0.54,
+      "travel": 0.449,
+      "glow": 0.65
+    },
+    {
+      "source": "plates/20.png",
+      "subject": "海湾大桥",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.55,
+      "travel": 0.45,
+      "glow": 0.79
+    },
+    {
+      "source": "plates/21.png",
+      "subject": "进贤门",
+      "duration": 1.5,
+      "edge": null,
+      "turn": 0.54,
+      "travel": 0.45,
+      "glow": 0.65
+    },
+    {
+      "source": "plates/22.png",
+      "subject": "翡翠",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.49,
+      "travel": 0.394,
+      "glow": 0.58
+    },
+    {
+      "source": "plates/23.png",
+      "subject": "牛肉丸",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.45,
+      "travel": 0.376,
+      "glow": 0.44
+    },
+    {
+      "source": "plates/24.png",
+      "subject": "无米粿",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.45,
+      "travel": 0.396,
+      "glow": 0.6
+    },
+    {
+      "source": "plates/25.png",
+      "subject": "红桃粿",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.43,
+      "travel": 0.381,
+      "glow": 0.49
+    },
+    {
+      "source": "plates/26.png",
+      "subject": "柑橘",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.45,
+      "travel": 0.422,
+      "glow": 0.8
+    },
+    {
+      "source": "plates/27.png",
+      "subject": "花灯",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.5,
+      "travel": 0.44,
+      "glow": 0.65
+    },
+    {
+      "source": "plates/28.png",
+      "subject": "巡游",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.48,
+      "travel": 0.423,
+      "glow": 0.36
+    },
+    {
+      "source": "plates/29.png",
+      "subject": "盐灶拖神",
+      "duration": 1,
+      "edge": null,
+      "turn": 0.67,
+      "travel": 0.49,
+      "glow": 0.77
+    },
+    {
+      "source": "plates/30.png",
+      "subject": "海岸",
+      "duration": 3,
+      "edge": null
+    }
+  ]
+}
